@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Bilal | Computer Science Student | Portfolio</title>
+    <meta name="description" content="Muhammad Bilal - 6th Semester Computer Science Student at University of Faisalabad. Portfolio showcasing web development projects and skills.">
+    <meta name="keywords" content="Computer Science Student, Web Developer, HTML, CSS, JavaScript, University of Faisalabad">
+    <meta name="author" content="Muhammad Bilal">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+</head>
+<body>
+    <!-- Skip to Main Content for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="header" role="banner">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="#" class="logo" aria-label="Home">MB<span>.</span></a>
+                
+                <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                
+                <ul class="nav-menu" role="menubar">
+                    <li role="none"><a href="#home" class="nav-link" role="menuitem">Home</a></li>
+                    <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                    <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                    <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+                    <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section" aria-labelledby="hero-heading">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-heading" class="hero-title">Hi, I'm <span class="highlight">Muhammad Bilal</span></h1>
+                    <p class="hero-subtitle">6th Semester Computer Science Student at University of Faisalabad</p>
+                    <p class="hero-description">Passionate about web development, software engineering, and creating digital solutions that make a difference.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image" role="img" aria-label="Student working on laptop">
+                    <div class="image-placeholder">
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading" class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I'm a passionate Computer Science student currently in my 6th semester at the University of Faisalabad. My journey in technology began with curiosity about how websites work, and it has evolved into a deep interest in full-stack web development.</p>
+                        <p>I believe in writing clean, efficient code and creating user-friendly interfaces. My academic projects have given me hands-on experience with various technologies, and I'm constantly learning new skills to stay updated with industry trends.</p>
+                        <div class="education-info">
+                            <h3>Education</h3>
+                            <p><strong>University of Faisalabad</strong><br>
+                            Bachelor of Science in Computer Science (6th Semester)<br>
+                            Expected Graduation: 2024</p>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Years Coding Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Technologies Learned</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading" class="section-title">My Projects</h2>
+                <p class="section-subtitle">Academic and personal projects showcasing my skills</p>
+                
+                <!-- Project Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="academic">Academic</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card web" role="article">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='400' height='250' fill='%232563eb'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EE-Commerce Website%3C/text%3E%3C/svg%3E" 
+                                 alt="E-commerce website dashboard showing product listings and cart functionality"
+                                 class="project-img">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Platform</h3>
+                            <p class="project-description">A full-featured online shopping platform with user authentication, product catalog, shopping cart, and payment integration.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">PHP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View source code for E-Commerce Platform">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="View live demo of E-Commerce Platform">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card academic" role="article">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='400' height='250' fill='%237c3aed'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3EStudent Management System%3C/text%3E%3C/svg%3E" 
+                                 alt="Student management system interface showing student records and grades"
+                                 class="project-img">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-description">Academic project for managing student records, attendance, and grades with admin and student portals.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Swing</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View source code for Student Management System">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Code
+                                </a>
+                                <button class="project-link view-details" aria-label="View more details about Student Management System">
+                                    <i class="fas fa-info-circle" aria-hidden="true"></i> Details
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card mobile" role="article">
+                        <div class="project-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='400' height='250' fill='%2310b981'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial' font-size='24' fill='white' text-anchor='middle' dominant-baseline='middle'%3ETask Manager App%3C/text%3E%3C/svg%3E" 
+                                 alt="Mobile task manager application interface showing to-do lists"
+                                 class="project-img">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Task Manager Mobile App</h3>
+                            <p class="project-description">Cross-platform mobile application for task management with notifications, categories, and progress tracking.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="View source code for Task Manager App">
+                                    <i class="fab fa-github" aria-hidden="true"></i> Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="View live demo of Task Manager App">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section" aria-labelledby="skills-heading">
+            <div class="container">
+                <h2 id="skills-heading" class="section-title">My Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+                
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code" aria-hidden="true"></i> Frontend</h3>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">HTML5</span><span class="skill-bar" data-level="95"></span></li>
+                            <li><span class="skill-name">CSS3</span><span class="skill-bar" data-level="90"></span></li>
+                            <li><span class="skill-name">JavaScript</span><span class="skill-bar" data-level="85"></span></li>
+                            <li><span class="skill-name">React</span><span class="skill-bar" data-level="80"></span></li>
+                            <li><span class="skill-name">Bootstrap</span><span class="skill-bar" data-level="90"></span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3><i class="fas fa-server" aria-hidden="true"></i> Backend</h3>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Node.js</span><span class="skill-bar" data-level="75"></span></li>
+                            <li><span class="skill-name">PHP</span><span class="skill-bar" data-level="80"></span></li>
+                            <li><span class="skill-name">MySQL</span><span class="skill-bar" data-level="85"></span></li>
+                            <li><span class="skill-name">MongoDB</span><span class="skill-bar" data-level="70"></span></li>
+                            <li><span class="skill-name">Python</span><span class="skill-bar" data-level="80"></span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3><i class="fas fa-tools" aria-hidden="true"></i> Tools & Others</h3>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Git & GitHub</span><span class="skill-bar" data-level="90"></span></li>
+                            <li><span class="skill-name">VS Code</span><span class="skill-bar" data-level="95"></span></li>
+                            <li><span class="skill-name">Figma</span><span class="skill-bar" data-level="75"></span></li>
+                            <li><span class="skill-name">Android Studio</span><span class="skill-bar" data-level="70"></span></li>
+                            <li><span class="skill-name">Office 365</span><span class="skill-bar" data-level="95"></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading" class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Feel free to contact me for collaboration or opportunities</p>
+                
+                <div class="contact-container">
+                    <form id="contactForm" class="contact-form" aria-labelledby="contact-heading">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" name="name" required 
+                                   aria-required="true" 
+                                   class="form-input"
+                                   placeholder="Your name">
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" required 
+                                   aria-required="true" 
+                                   class="form-input"
+                                   placeholder="your.email@example.com">
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" 
+                                   class="form-input"
+                                   placeholder="Project inquiry or question">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      aria-required="true" 
+                                      class="form-textarea"
+                                      placeholder="Tell me about your project or question..."></textarea>
+                            <div class="error-message" id="message-error"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+                        </button>
+                        
+                        <div id="form-message" class="form-message" role="alert" aria-live="polite"></div>
+                    </form>
+                    
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <ul class="contact-details">
+                            <li>
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <span>bilal.cs.student@email.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <span>+92 300 1234567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <span>University of Faisalabad, Faisalabad, Pakistan</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-user-graduate" aria-hidden="true"></i>
+                                <span>6th Semester Computer Science</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="GitHub Profile">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn Profile">
+                                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter Profile">
+                                <i class="fab fa-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Portfolio Website">
+                                <i class="fas fa-globe" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Muhammad Bilal</h3>
+                    <p>Computer Science Student | Web Developer</p>
+                </div>
+                <div class="footer-quote">
+                    <p>"Code is like humor. When you have to explain it, it's bad." - Cory House</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Muhammad Bilal. All rights reserved.</p>
+                <p>University of Faisalabad | 6th Semester Computer Science</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal (Hidden by default) -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
